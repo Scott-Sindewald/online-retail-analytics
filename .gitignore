@@ -205,3 +205,34 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Secrets & credentials
+profiles.yml
+.env
+.env.*
+
+# Private keys
+*.pem
+*.key
+.keys/
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+compiled/
+
+# Python
+__pycache__/
+*.pyc
+
+# Python virtual environment
+retailanalytics/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

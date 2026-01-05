@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: online_retail
+    database: ANALYTICS_RETAIL
+    schema: RAW
+    tables:
+      - name: ONLINE_RETAIL
+        loaded_at_field: invoice_date
+        freshness:
+          warn_after:
+            count: 24
+            period: hour
+          error_after:
+            count: 48
+            period: hour
