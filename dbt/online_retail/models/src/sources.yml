@@ -1,16 +1,9 @@
 version: 2
 
 sources:
-  - name: online_retail
+  - name: raw
     database: ANALYTICS_RETAIL
     schema: RAW
     tables:
-      - name: ONLINE_RETAIL
-        loaded_at_field: invoice_date
-        freshness:
-          warn_after:
-            count: 24
-            period: hour
-          error_after:
-            count: 48
-            period: hour
+      - name: online_retail
+        # removed loaded_at_field, since invoice_date is a business field
